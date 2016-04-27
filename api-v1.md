@@ -1,11 +1,14 @@
+API V1
+===
 
-# Resources
+## Resources
 
-## Auth
+### Auth
 
 #### ```/auth```
  
 Two-steps authorization to got token.
+All your request must has this token in ```HEADER``` as ```token=xxxxxxxxxx```
 
 Response:
 ```json
@@ -15,7 +18,7 @@ Response:
 }
 ```
 
-## Providers
+### Providers
 
 #### /providers
 
@@ -41,6 +44,6 @@ Response - A list of providers.
 ]
 ```
 
-## Infrastructures
+### Infrastructures
 
   
