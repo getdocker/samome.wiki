@@ -4,12 +4,12 @@ SAMOME
 Samome is a production to manage your cloud resources. You may create virtual machine on different public and private cloud in a single place.
 You may also deploy your services, applications in a single place.
 
-[Major wiki](https://gitlab.com/samuelchen/samome/wikis/home)
-[Backup wiki](https://github.com/getdocker/samome/wiki)
+Wiki links:
+* [Major wiki](https://gitlab.com/samuelchen/samome/wikis/home)
+* [Backup wiki](https://github.com/getdocker/samome/wiki)
 
 Run locally:
-
-```shell
+```sh 
 gem install gollum
 cd samome.wiki
 gollum
