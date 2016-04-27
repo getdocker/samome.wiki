@@ -1,8 +1,9 @@
 
 # Resources
 
-* Auth
-  - ```/auth```
+## Auth
+
+#### ```/auth```
  
 Two-steps authorization to got token.
 
@@ -14,8 +15,9 @@ Response:
 }
 ```
 
-* Providers
-  - /providers
+## Providers
+
+#### /providers
 
 ```GET```  To list all supported providers.
 
@@ -39,7 +41,6 @@ Response - A list of providers.
 ]
 ```
 
-
-  2. Infrastructures
+## Infrastructures
 
   
