@@ -10,6 +10,7 @@ Wiki links:
 * [Backup wiki](https://github.com/getdocker/samome/wiki)
 
 Run locally:
+
 ```sh 
 gem install gollum
 cd samome.wiki
@@ -21,6 +22,7 @@ gollum
 [2016-04-28 01:06:46] INFO  WEBrick::HTTPServer#start: pid=9473 port=4567
 
 ```
+
 If you are facing build error while installing *gollum*, try:
 ```sudo apt-get install libicu-dev```
 
