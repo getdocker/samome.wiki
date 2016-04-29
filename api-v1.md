@@ -1,6 +1,8 @@
 API V1
 ===
 
+[TOC]
+
 ## Resources
 
 ### Auth
