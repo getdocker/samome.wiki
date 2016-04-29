@@ -44,6 +44,48 @@ Response - A list of providers.
 ]
 ```
 
+```POST``` to create a supported provider. 
+
+        Creating suppported provider is not supported in REST API. Only admin can added mannually.
+        
+#### /providers/(provider-uuid)
+
+```GET``` to obtain a provider detail.
+
+
+### Virtual Machine
+
+#### ```/vms```
+
+```GET``` to retrieve a list of existing virtual machines
+
+```POST``` to create a virtual machine
+
+#### ```/vms/(vm-uuid)```
+
+```GET``` to retrieve a virtual machine detail
+
+```PUT``` to modify a virtual machine configuration
+
+```DELETE``` to destroy a virtual machine 
+
+#### ```/vms/(vm-uuid)/start```
+
+```POST``` to start a stopped virtual machine
+
+
+#### ```/vms/(vm-uuid)/stop```
+
+```POST``` to stop a running virtual machine
+
+#### ```/vms/(vm-uuid)/snapshots```
+
+```GET``` to list all snapshots of current virtual machine
+
+```POST``` to take a snapshot for a virtual machine
+
+
+
 ### Infrastructures
 
   
