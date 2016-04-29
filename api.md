@@ -1,6 +1,8 @@
 API
 ===
 
+[TOC]
+
 ## [v2](api-v2)
 
 ### v2 release note

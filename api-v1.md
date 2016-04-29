@@ -3,11 +3,10 @@ API V1
 
 [TOC]
 
-## Resources
 
-### Auth
+## Auth
 
-#### ```/auth```
+### ```/auth```
  
 Two-steps authorization to got token.
 All your request must has this token in ```HEADER``` as ```token=xxxxxxxxxx```
@@ -20,9 +19,9 @@ Response:
 }
 ```
 
-### Providers
+## Providers
 
-#### /providers
+### /providers
 
 ```GET```  To list all supported providers.
 
@@ -50,20 +49,24 @@ Response - A list of providers.
 
         Creating suppported provider is not supported in REST API. Only admin can added mannually.
         
-#### /providers/(provider-uuid)
+### /providers/(provider-uuid)
 
 ```GET``` to obtain a provider detail.
 
 
-### Virtual Machine
+## Virtual Machine
 
-#### ```/vms```
+### ```/vms```
 
 ```GET``` to retrieve a list of existing virtual machines
 
-```POST``` to create a virtual machine
+### ```/vms/(provider-id)```
 
-#### ```/vms/(vm-uuid)```
+```GET``` to retrieve a list of virtual machines of specified provider
+
+```POST``` to create a virtual machine by specified provider
+
+### ```/vms/(vm-uuid)```
 
 ```GET``` to retrieve a virtual machine detail
 
@@ -76,18 +79,24 @@ Response - A list of providers.
 ```POST``` to start a stopped virtual machine
 
 
-#### ```/vms/(vm-uuid)/stop```
+### ```/vms/(vm-uuid)/stop```
 
 ```POST``` to stop a running virtual machine
 
-#### ```/vms/(vm-uuid)/snapshots```
+### ```/vms/(vm-uuid)/snapshots```
 
 ```GET``` to list all snapshots of current virtual machine
 
 ```POST``` to take a snapshot for a virtual machine
 
 
+## Snapshots
 
-### Infrastructures
+### ```/snapshots/(snapshot-uuid)/```
+
+```GET``` to retrieve a snapshot detail
+```DELETE``` to delete a snapshot
+
+
 
   

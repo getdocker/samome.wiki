@@ -1,6 +1,7 @@
 Design
 =====
 
+[TOC]
 
 * [Infrastructure](infrastructure)
 * [API](api)
