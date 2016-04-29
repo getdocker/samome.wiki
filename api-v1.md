@@ -74,14 +74,17 @@ Response - A list of providers.
 
 ```DELETE``` to destroy a virtual machine 
 
-#### ```/vms/(vm-uuid)/start```
+### ```/vms/(vm-uuid)/start```
 
 ```POST``` to start a stopped virtual machine
-
 
 ### ```/vms/(vm-uuid)/stop```
 
 ```POST``` to stop a running virtual machine
+
+### ```/vms/(vvm-uuid)/pause```
+
+```POST``` to pause a running virtual machine
 
 ### ```/vms/(vm-uuid)/snapshots```
 
@@ -89,6 +92,24 @@ Response - A list of providers.
 
 ```POST``` to take a snapshot for a virtual machine
 
+
+## Flavor & DC
+
+_flavor means the combination of cpu cores, memory and disk size and so on._
+
+### ```/flavors/(provider-id)```
+
+```GET``` to list all available flavors of a provider.
+
+
+### ```/flavors/(dc-uuid)```
+
+```GET``` to list all available flavors of a data-center.
+
+
+### ```/dcs/(provider-id)```
+
+```GET``` to list all data-centers of a specified provider
 
 ## Snapshots
 
